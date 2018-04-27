@@ -1,1 +1,15 @@
+1. Idebeskrivning
+Följande krävs:
+En hemsida för en pizzeria. Den består av en tre delsidor, hem, menyn och karta över var de finns
 
+2. Skisser
+Följande krävs:
+
+Skisser för samtliga sidtyper
+
+
+3. Domskript
+På mobilsidan kommer jag att använda en hamburgarmeny och en grej som gör att man kan skrolla men headern syns fortfarande
+
+4. Bildbehandling
+Kommer att photoshoppa några pizzor 
