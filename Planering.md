@@ -6,6 +6,7 @@ En hemsida för en pizzeria. Den består av en tre delsidor, hem, menyn och kart
 Följande krävs:
 
 Skisser för samtliga sidtyper
+https://github.com/itggot-Lukas-Schiavone/slutprojekt-webbutveckling/blob/master/misc/skiss1.jpg
 
 
 3. Domskript
