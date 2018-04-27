@@ -1,7 +1,18 @@
+# 2018-04-27
+
+## Vad har jag gjort idag?
+* Gjort planeringen till min hemsida och börjat jobba med layouten
+
+## Vad lärde jag mig/Vad gick mindre bra?
+* Det var svårt att göra skisserna och CSS klurade lite
+
+## Vad ska jag göra nästa gång?
+* Förhoppningsvis göra klart layouten och börja arbeta med en av delsidorna
+
 # 2018-04-20
 
 ## Vad har jag gjort idag?
-Försökt komma på vad min hemsida ska vara
+* Försökt komma på vad min hemsida ska vara
 
 ## Vad lärde jag mig/ Vad gick mindre bra?
 * Jag kom inte på vad min hemsida ska vara
