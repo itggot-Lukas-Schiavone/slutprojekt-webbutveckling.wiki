@@ -1,3 +1,14 @@
+# 2018-05-04
+
+## Vad har jag gjort idag
+* Förfinade headern och började arbeta med en av delsidorna
+
+## Vad har jag lärt mig/Vad gick mindre bra?
+* Griden på hemsidan var lite konstig och det tog sin tid att fixa den
+
+## Vad ska jag göra nästa gång?
+* Arbeta med en av hemsidorna och griden
+
 # 2018-04-27
 
 ## Vad har jag gjort idag?
