@@ -1,3 +1,14 @@
+# 2018-05-16
+
+## Vad har jag gjort idag
+* Arbetat lite med index
+
+## Vad har jag lärt mig/Vad gick mindre bra
+* Inget särkilt
+
+## Vad ska jag höra nästa gång
+* Göra klart index
+
 # 2018-05-04
 
 ## Vad har jag gjort idag
