@@ -1,4 +1,4 @@
-# 2018-05-16
+# 2018-05-18
 
 ## Vad har jag gjort idag
 * Började arbeta med menyhemsidan och implementerade ett javascript
