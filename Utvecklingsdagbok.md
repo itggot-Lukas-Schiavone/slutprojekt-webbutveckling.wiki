@@ -1,6 +1,17 @@
 # 2018-05-16
 
 ## Vad har jag gjort idag
+* Började arbeta med menyhemsidan och implementerade ett javascript
+
+## Vad har jag lärt mig/ Vad gick mindre bra
+* Har lärt mig lite om hur javascript fungerar
+
+## Vad ska jag göra nästa gång
+* göra klart menyn och börja arbeta på den sista delhemsidan
+
+# 2018-05-16
+
+## Vad har jag gjort idag
 * Arbetat lite med index
 
 ## Vad har jag lärt mig/Vad gick mindre bra
