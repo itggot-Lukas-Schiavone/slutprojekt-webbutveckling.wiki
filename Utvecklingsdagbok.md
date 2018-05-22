@@ -1,3 +1,14 @@
+# 2018-05-22
+
+## Vad har jag gjort idag
+* Jag gjorde klart de två kvarstående delhemsidorna och mobilanpassade allting
+
+## Vad har jag lärt mig/Vad gick mindre bra
+* Photoshop var svårt till och börja med och jag visste inte riktigt hur jag skulle gå till väga
+
+## Vad ska jag göra nästa gång
+* Fixa en hover grej för javascriptet och sedan är jag förhoppningsvis klar
+
 # 2018-05-18
 
 ## Vad har jag gjort idag
