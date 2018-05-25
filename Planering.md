@@ -11,6 +11,8 @@ En hemsida för en pizzeria. Den består av en tre delsidor, hem, menyn och kart
 3. Domskript
 
 På mobilsidan kommer jag att använda en hamburgarmeny och en grej som gör att man kan skrolla men headern syns fortfarande
+***
+
 
 4. Bildbehandling
 
