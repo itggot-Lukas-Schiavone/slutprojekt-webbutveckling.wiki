@@ -4,8 +4,8 @@ En hemsida för en pizzeria. Den består av en tre delsidor, hem, menyn och kart
 
 2. Skisser
 
-* https://github.com/itggot-Lukas-Schiavone/slutprojekt-webbutveckling/blob/master/misc/skiss1.jpg
-* https://github.com/itggot-Lukas-Schiavone/slutprojekt-webbutveckling/blob/master/misc/skiss2.jpg
+* https://github.com/itggot-Lukas-Schiavone/slutprojekt-webbutveckling/blob/master/misc/skiss1.jpg **ÄNDRING: Ytterliggare en div med en bild på en kock, inget javascript på mobilhemsidan**
+* https://github.com/itggot-Lukas-Schiavone/slutprojekt-webbutveckling/blob/master/misc/skiss2.jpg **ÄNDRING: Ett javaskript som gör att man ser bilderna på pizzorna om man trycker på deras containers**
 * https://github.com/itggot-Lukas-Schiavone/slutprojekt-webbutveckling/blob/master/misc/skiss3.jpg
 
 3. Domskript
